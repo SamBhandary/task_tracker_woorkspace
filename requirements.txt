@@ -1,0 +1,9 @@
+# core app requirements
+fastapi[standard]
+pytest
+httpx
+
+# core workflow requirements
+langgraph
+openai
+python-dotenv
